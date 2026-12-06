@@ -12,7 +12,8 @@ Welcome to the official GitHub organization for the **SP Programming Language (`
 | [**`registry`**](https://github.com/splangfoundation/registry) | Official package registry web portal (`registry.splang.shantopaul.com`) and SP-native registry backend service |
 | [**`website`**](https://github.com/splangfoundation/website) | Official SP Lang website (`splang.shantopaul.com`) |
 | [**`docs`**](https://github.com/splangfoundation/docs) | Language specification, syntax guide, stdlib reference, ADRs, tutorials, and documentation portal (`docs.splang.shantopaul.com`) |
-| [**`examples`**](https://github.com/splangfoundation/examples) | 46 numbered SP tutorials, standalone demos, and full-stack reference applications |
+| [**`examples`**](https://github.com/splangfoundation/examples) | 46 numbered SP tutorials, standalone demos, and backend CRUD examples |
+| [**`todolist`**](https://github.com/splangfoundation/todolist) | Production full-stack ToDoList reference app (pure SP v4.0.0 backend + Next.js 14 frontend) |
 | [**`benchmarks`**](https://github.com/splangfoundation/benchmarks) | Cross-language performance benchmarks (SP vs C/C++/Rust/Java/JS/Python) and backend load benchmarks |
 | [**`brand`**](https://github.com/splangfoundation/brand) | Official SP Lang logos, SVG brand kit, and high-resolution assets |
 
