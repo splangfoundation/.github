@@ -21,7 +21,6 @@ Welcome to the official GitHub organization for the **SP Programming Language (`
 
 - **`splangfoundation/splang`** is the canonical version anchor (currently `v4.0.0`). Every compiler release publishes pre-built archives (`spc`, `spm`, `spls`, `spd`, `stdlib/`, `libsp_runtime`).
 - **`installer`**, **`vscode-splang`**, **`registry`**, **`examples`**, and **`benchmarks`** consume released `splang` binaries without coupling to C++ compiler internals.
-- **Original Monorepo History:** All repositories above were migrated with full per-file git commit history preserved from [`shantopaul/SP-Language`](https://github.com/shantopaul/SP-Language).
 
 ## Links
 
